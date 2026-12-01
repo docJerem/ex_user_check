@@ -30,10 +30,10 @@ defmodule ExUserCheck.MixProject do
   defp deps do
     [
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
-      {:doctor, "~> 0.23.0", only: :dev},
+      {:doctor, "~> 0.23", only: :dev},
       {:exconstructor, "~> 1.2"},
-      {:excoveralls, "~> 0.18.1", only: [:test], runtime: false},
-      {:ex_doc, "~> 0.33.0", only: :dev, runtime: false},
+      {:excoveralls, "~> 0.18", only: [:test], runtime: false},
+      {:ex_doc, "~> 0.33", only: :dev, runtime: false},
       {:mix_audit, "~> 2.1", only: [:dev, :test], runtime: false},
       {:mix_test_watch, "~> 1.2", only: :dev, runtime: false},
       {:mox, "~> 1.0", only: :test},
